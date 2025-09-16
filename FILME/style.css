@@ -1,0 +1,177 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background: linear-gradient(#eae4d5, #6e391e);
+}
+
+header{
+    background: #53240c;
+    color: #fdcc45;
+    padding: 1rem 0;
+    text-align: center;
+}
+
+.titulo{
+    width: 250px;
+    height: 150px;
+}
+
+nav ul li{
+    display: inline;
+    margin: 0 10px;
+}
+
+nav ul{
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li a{
+    color: rgb(230, 189, 109);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover{
+    color:rgb(234, 232, 231);
+    cursor: pointer;
+}
+
+section{
+    padding: 2rem;
+    margin: 1rem;
+    background: #53240c;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgb(0, 0, 0);
+}
+
+.conteiner{
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+h2{
+    margin-bottom: 1rem;
+    color:rgb(250, 203, 123);
+
+}
+
+h4{
+    font-family: Arial, Helvetica, sans-serif;
+    color:rgb(248, 244, 237);
+
+}
+
+
+.sobre-filme{
+    flex: 1;
+}
+
+.sobre-filme h2{
+    margin-bottom: 0.4rem;
+}
+
+.sobre-filme p{
+    font-size: 1rem;
+    color:hsl(247, 100%, 97%);
+}
+
+.cards{
+    display: flex;
+    gap: 1rem;
+}
+
+.card{
+    color: hsl(236, 80%, 96%);
+    background: radial-gradient(circle, #a06e6e, #743838);
+    border-radius: 8px;
+    padding: 1rem;
+    width: 100%;
+    box-shadow: 0 4px 8px #2b0000;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    
+}
+
+
+.card:hover{
+    transform: scale(1.03);
+    box-shadow: 0 8px 16px rgb(103, 50, 9);
+}
+
+.hobby i{
+    font-size: 2rem;
+    color: #390909;
+}
+
+.minha-formaçao{
+    color: #eff3ff;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+.flor{
+    align-items: center;
+    justify-content: center;
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #e2e2e2;
+}
+
+footer{
+    padding: 2rem;
+    margin: 1rem;
+    background: #5c1919;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgb(204, 199, 246);
+    justify-items: center;
+}
+
+.video-container iframe {
+  width: 100%;
+  height: 400px;
+  margin-bottom: 20px;
+}
+
+.cartao{
+    border: 4px solid #3d260f;
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 20px;
+    display: inline-block;
+    vertical-align: top;
+    width: 300px;
+    height: 450px;
+    background-color: rgba(227, 204, 192, 0.525);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0,3s ease, box-shadow 0,3s ease;
+}
+
+.cartao img{
+    width: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #4d3020;
+    width: 250px;
+    height: 250px;
+
+}
+
+h5{
+    color: #eff3ff;
+}
+
+footer img{
+    width: 100%;
+    object-fit: cover;
+    width: 850px;
+    height: 450px;
+
+}
